@@ -341,6 +341,11 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://lennoxx2703-collab.github.io/jesus-daily-blog/tags/darkness/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://lennoxx2703-collab.github.io/jesus-daily-blog/tags/decisions/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
@@ -2347,6 +2352,11 @@
   </url>
   <url>
     <loc>https://lennoxx2703-collab.github.io/jesus-daily-blog/posts/2026-11-28-i-will-make-you-to-become/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://lennoxx2703-collab.github.io/jesus-daily-blog/posts/2026-11-28-it-was-now-dark/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
