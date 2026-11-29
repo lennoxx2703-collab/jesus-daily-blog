@@ -837,6 +837,14 @@ export const quotes: FaithQuote[] = [
     sourceTitle: "Sports Spectrum: Iowa State's Aiden Flora, nation's leading rusher, chases Heisman Trophy 'with God as my guide' (Nov 24, 2026, quoting the Heisman Hopefuls Podcast)",
     sourceUrl: 'https://sportsspectrum.com/sport/football/2026/11/24/iowa-state-aiden-flora-leading-rusher-heisman-god-guide/',
   },
+  {
+    id: 'hillary-scott-he-chooses-us-2026',
+    person: 'Hillary Scott (Lady A)',
+    quote: "But He doesn't wait until we're all painted up and pretty and performing perfectly. He chooses us. … We can be a dirty mess. And He just welcomes us in.",
+    year: 2026,
+    sourceTitle: "Crosswalk Headlines: Lady A's Hillary Scott Opens Up About Her Faith in Jesus and Her Love for 'The Chosen' (Michael Foust, Nov 17, 2026)",
+    sourceUrl: 'https://www.crosswalk.com/headlines/contributors/michael-foust/lady-as-hillary-scott-opens-up-about-her-faith-in-jesus-and-her-love-for-the-chosen.html',
+  },
 ];
 /** Local calendar day-of-year, 0-based (Jan 1 = 0). */
 export function dayIndexForDate(date: Date = new Date()): number {
