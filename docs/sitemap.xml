@@ -291,6 +291,11 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://lennoxx2703-collab.github.io/jesus-daily-blog/tags/christmas/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://lennoxx2703-collab.github.io/jesus-daily-blog/tags/cleansing/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
@@ -2407,6 +2412,11 @@
   </url>
   <url>
     <loc>https://lennoxx2703-collab.github.io/jesus-daily-blog/posts/2026-11-30-be-it-unto-me-according-to-thy-word/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://lennoxx2703-collab.github.io/jesus-daily-blog/posts/2026-11-30-no-room-for-them-in-the-inn/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
