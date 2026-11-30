@@ -845,6 +845,14 @@ export const quotes: FaithQuote[] = [
     sourceTitle: "Crosswalk Headlines: Lady A's Hillary Scott Opens Up About Her Faith in Jesus and Her Love for 'The Chosen' (Michael Foust, Nov 17, 2026)",
     sourceUrl: 'https://www.crosswalk.com/headlines/contributors/michael-foust/lady-as-hillary-scott-opens-up-about-her-faith-in-jesus-and-her-love-for-the-chosen.html',
   },
+  {
+    id: 'devon-dampier-all-my-faith-christ-2026',
+    person: 'Devon Dampier (Utah QB)',
+    quote: "I'm a Christian. I put all my faith into Christ … Football isn't my No. 1 priority. My relationship with God means everything to me.",
+    year: 2026,
+    sourceTitle: "Sports Spectrum: Dual-threat QB Devon Dampier leading No. 2 Utah as he strives 'to be more Christlike' (Cole Claybourn, Nov 12, 2026, quoting Deseret News)",
+    sourceUrl: 'https://sportsspectrum.com/sport/football/2026/11/12/devon-dampier-utah-aims-more-christlike/',
+  },
 ];
 /** Local calendar day-of-year, 0-based (Jan 1 = 0). */
 export function dayIndexForDate(date: Date = new Date()): number {
