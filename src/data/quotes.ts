@@ -853,6 +853,14 @@ export const quotes: FaithQuote[] = [
     sourceTitle: "Sports Spectrum: Dual-threat QB Devon Dampier leading No. 2 Utah as he strives 'to be more Christlike' (Cole Claybourn, Nov 12, 2026, quoting Deseret News)",
     sourceUrl: 'https://sportsspectrum.com/sport/football/2026/11/12/devon-dampier-utah-aims-more-christlike/',
   },
+  {
+    id: 'fatima-bosch-owe-to-god-2026',
+    person: 'Fátima Bosch (Miss Universe 2025)',
+    quote: "Everything I am and everything I was able to achieve on this stage I owe first and foremost to God. My faith has been my support at every step and today I close this chapter with a heart full of gratitude, proudly proclaiming what I believe in.",
+    year: 2026,
+    sourceTitle: "The Christian Post: Fátima Bosch says goodbye to Miss Universe: 'Long live Christ the King' (Javier Bolaños, Nov 25, 2026)",
+    sourceUrl: 'https://www.christianpost.com/news/ftima-bosch-says-goodbye-to-miss-universe-long-live-christ.html',
+  },
 ];
 /** Local calendar day-of-year, 0-based (Jan 1 = 0). */
 export function dayIndexForDate(date: Date = new Date()): number {
