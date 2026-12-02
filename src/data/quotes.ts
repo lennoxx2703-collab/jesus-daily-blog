@@ -861,6 +861,14 @@ export const quotes: FaithQuote[] = [
     sourceTitle: "The Christian Post: Fátima Bosch says goodbye to Miss Universe: 'Long live Christ the King' (Javier Bolaños, Nov 25, 2026)",
     sourceUrl: 'https://www.christianpost.com/news/ftima-bosch-says-goodbye-to-miss-universe-long-live-christ.html',
   },
+  {
+    id: 'undertaker-bring-us-home-2026',
+    person: "Mark Calaway ('The Undertaker', WWE Hall of Famer)",
+    quote: "Jesus came down, I believe wholeheartedly that he got on that cross for a reason, and that was to bring us home to the Father.",
+    year: 2026,
+    sourceTitle: "ChurchLeaders: 'The Undertaker' Mark Calaway: Jesus Came To 'Bring Us Home to the Father' (Stephanie Martin, Dec 1, 2026, quoting The School of Hard Knocks interview)",
+    sourceUrl: 'https://churchleaders.com/news/2226213-the-undertaker-mark-calaway-jesus-home-father.html',
+  },
 ];
 /** Local calendar day-of-year, 0-based (Jan 1 = 0). */
 export function dayIndexForDate(date: Date = new Date()): number {
