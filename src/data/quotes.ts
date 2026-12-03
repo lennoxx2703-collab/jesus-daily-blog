@@ -869,6 +869,14 @@ export const quotes: FaithQuote[] = [
     sourceTitle: "ChurchLeaders: 'The Undertaker' Mark Calaway: Jesus Came To 'Bring Us Home to the Father' (Stephanie Martin, Dec 1, 2026, quoting The School of Hard Knocks interview)",
     sourceUrl: 'https://churchleaders.com/news/2226213-the-undertaker-mark-calaway-jesus-home-father.html',
   },
+  {
+    id: 'micah-potter-relationship-with-jesus-2026',
+    person: 'Micah Potter (Portland Trail Blazers center)',
+    quote: "It comes from my relationship with Jesus … the thankfulness I have for what He's provided for me and my family.",
+    year: 2026,
+    sourceTitle: "The Christian Post: NBA player credits 'relationship with Jesus' for his 'positive attitude' (Ryan Foley, Dec 2, 2026, postgame interview Dec 1, 2026)",
+    sourceUrl: 'https://www.christianpost.com/news/nba-player-credits-walk-with-jesus-im-going-to-get-spiritual.html',
+  },
 ];
 /** Local calendar day-of-year, 0-based (Jan 1 = 0). */
 export function dayIndexForDate(date: Date = new Date()): number {
