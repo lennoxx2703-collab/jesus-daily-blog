@@ -877,6 +877,14 @@ export const quotes: FaithQuote[] = [
     sourceTitle: "The Christian Post: NBA player credits 'relationship with Jesus' for his 'positive attitude' (Ryan Foley, Dec 2, 2026, postgame interview Dec 1, 2026)",
     sourceUrl: 'https://www.christianpost.com/news/nba-player-credits-walk-with-jesus-im-going-to-get-spiritual.html',
   },
+  {
+    id: 'jamie-macdonald-first-love-2026',
+    person: 'Jamie MacDonald (Christian singer, 2026 GMA Dove New Artist of the Year)',
+    quote: "This music all came from a really long, quiet, hidden season with the Lord … But He's my first love, and so I don't think I'm gonna have a hard time squirreling away with the Lord and making sure that He's number one.",
+    year: 2026,
+    sourceTitle: "Crosswalk: Jamie MacDonald Says Jesus Remains Her 'First Love' Amid Fast Rise in Christian Music (Michael Foust, Dec 3, 2026)",
+    sourceUrl: 'https://www.crosswalk.com/headlines/contributors/michael-foust/jamie-macdonald-says-jesus-remains-her-first-love-amid-fast-rise-in-christian-music.html',
+  },
 ];
 /** Local calendar day-of-year, 0-based (Jan 1 = 0). */
 export function dayIndexForDate(date: Date = new Date()): number {
