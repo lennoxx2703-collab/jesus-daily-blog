@@ -911,6 +911,11 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://lennoxx2703-collab.github.io/jesus-daily-blog/tags/praise/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://lennoxx2703-collab.github.io/jesus-daily-blog/tags/prayer/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
@@ -2502,6 +2507,11 @@
   </url>
   <url>
     <loc>https://lennoxx2703-collab.github.io/jesus-daily-blog/posts/2026-12-03-blessed-is-she-that-believed/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://lennoxx2703-collab.github.io/jesus-daily-blog/posts/2026-12-04-my-soul-doth-magnify-the-lord/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
