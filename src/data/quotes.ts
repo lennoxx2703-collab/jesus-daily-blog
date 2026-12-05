@@ -885,6 +885,14 @@ export const quotes: FaithQuote[] = [
     sourceTitle: "Crosswalk: Jamie MacDonald Says Jesus Remains Her 'First Love' Amid Fast Rise in Christian Music (Michael Foust, Dec 3, 2026)",
     sourceUrl: 'https://www.crosswalk.com/headlines/contributors/michael-foust/jamie-macdonald-says-jesus-remains-her-first-love-amid-fast-rise-in-christian-music.html',
   },
+  {
+    id: 'brandon-lowe-jesus-fill-that-bag-2026',
+    person: 'Brandon Lowe (MLB second baseman, 2026 Silver Slugger)',
+    quote: "This world and the ideas of this world always leave room for more … It's just thrown into an empty bag with a hole at the bottom; it doesn't fill up anything. But if you put Jesus first in everything else, Jesus can help you fill that bag.",
+    year: 2026,
+    sourceTitle: "Sports Spectrum: Slugger Brandon Lowe not worried amid MLB lockout, free agency as he keeps 'Jesus first' (Cole Claybourn, Dec 3, 2026)",
+    sourceUrl: 'https://sportsspectrum.com/sport/baseball/2026/12/03/brandon-lowe-mlb-lockout-free-agency-jesus-first/',
+  },
 ];
 /** Local calendar day-of-year, 0-based (Jan 1 = 0). */
 export function dayIndexForDate(date: Date = new Date()): number {
