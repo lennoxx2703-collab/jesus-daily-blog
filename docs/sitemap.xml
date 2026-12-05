@@ -1081,6 +1081,11 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://lennoxx2703-collab.github.io/jesus-daily-blog/tags/silence/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://lennoxx2703-collab.github.io/jesus-daily-blog/tags/small-offerings/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
@@ -2527,6 +2532,11 @@
   </url>
   <url>
     <loc>https://lennoxx2703-collab.github.io/jesus-daily-blog/posts/2026-12-04-strengthen-ye-the-weak-hands/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://lennoxx2703-collab.github.io/jesus-daily-blog/posts/2026-12-05-his-name-is-john/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
