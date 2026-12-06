@@ -893,6 +893,14 @@ export const quotes: FaithQuote[] = [
     sourceTitle: "Sports Spectrum: Slugger Brandon Lowe not worried amid MLB lockout, free agency as he keeps 'Jesus first' (Cole Claybourn, Dec 3, 2026)",
     sourceUrl: 'https://sportsspectrum.com/sport/baseball/2026/12/03/brandon-lowe-mlb-lockout-free-agency-jesus-first/',
   },
+  {
+    id: 'stephen-baldwin-sure-of-jesus-2026',
+    person: 'Stephen Baldwin (actor)',
+    quote: "When the world seems like it's falling apart, we need something we can really be sure of. And that thing for me is Jesus.",
+    year: 2026,
+    sourceTitle: "Fox News Digital: Stephen Baldwin says Hollywood is seeing 'mind-blowing' shift as more celebrities embrace Christianity (Danielle Minnetian, Nov 28, 2026)",
+    sourceUrl: 'https://www.foxnews.com/entertainment/stephen-baldwin-hollywood-mind-blowing-shift-celebrities-embrace-christianity',
+  },
 ];
 /** Local calendar day-of-year, 0-based (Jan 1 = 0). */
 export function dayIndexForDate(date: Date = new Date()): number {
