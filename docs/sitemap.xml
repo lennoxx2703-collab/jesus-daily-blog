@@ -1006,6 +1006,11 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://lennoxx2703-collab.github.io/jesus-daily-blog/tags/romans/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://lennoxx2703-collab.github.io/jesus-daily-blog/tags/sabbath/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
@@ -2552,6 +2557,11 @@
   </url>
   <url>
     <loc>https://lennoxx2703-collab.github.io/jesus-daily-blog/posts/2026-12-05-the-book-of-the-generation/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://lennoxx2703-collab.github.io/jesus-daily-blog/posts/2026-12-06-the-god-of-hope/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
