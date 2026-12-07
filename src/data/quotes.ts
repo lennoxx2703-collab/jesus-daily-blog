@@ -901,6 +901,14 @@ export const quotes: FaithQuote[] = [
     sourceTitle: "Fox News Digital: Stephen Baldwin says Hollywood is seeing 'mind-blowing' shift as more celebrities embrace Christianity (Danielle Minnetian, Nov 28, 2026)",
     sourceUrl: 'https://www.foxnews.com/entertainment/stephen-baldwin-hollywood-mind-blowing-shift-celebrities-embrace-christianity',
   },
+  {
+    id: 'mccaffrey-faith-in-jesus-bart-starr-2026',
+    person: 'Christian McCaffrey (49ers RB)',
+    quote: "The things that were consistent for me — that I truly believe I wouldn't be standing up here without it — was God, my faith in Jesus, and the people around me.",
+    year: 2026,
+    sourceTitle: "Sports Spectrum: 49ers RB Christian McCaffrey honored at Super Bowl Breakfast, credits 'my faith in Jesus' (Kevin Mercer, Feb 10, 2026)",
+    sourceUrl: 'https://sportsspectrum.com/sport/football/2026/02/10/christian-mccaffrey-super-bowl-breakfast-faith-jesus/',
+  },
 ];
 /** Local calendar day-of-year, 0-based (Jan 1 = 0). */
 export function dayIndexForDate(date: Date = new Date()): number {
