@@ -909,6 +909,14 @@ export const quotes: FaithQuote[] = [
     sourceTitle: "Sports Spectrum: 49ers RB Christian McCaffrey honored at Super Bowl Breakfast, credits 'my faith in Jesus' (Kevin Mercer, Feb 10, 2026)",
     sourceUrl: 'https://sportsspectrum.com/sport/football/2026/02/10/christian-mccaffrey-super-bowl-breakfast-faith-jesus/',
   },
+  {
+    id: 'pratt-big-gift-jesus-here-now-2026',
+    person: 'Chris Pratt',
+    quote: "We all know He was born in a manger 2,000 years ago, but the thing that we all forget so often is that He's here right now, too. He's right here with me. He's right there with you every single moment of every single day.",
+    year: 2026,
+    sourceTitle: "The Christian Post: Chris Pratt urges fans to turn to Jesus this Christmas: 'He's here right now' (Leah MarieAnn Klett, Dec 3, 2026, quoting Pratt's Instagram video)",
+    sourceUrl: 'https://www.christianpost.com/news/chris-pratt-urges-fans-to-turn-to-jesus-this-christmas.html',
+  },
 ];
 /** Local calendar day-of-year, 0-based (Jan 1 = 0). */
 export function dayIndexForDate(date: Date = new Date()): number {
