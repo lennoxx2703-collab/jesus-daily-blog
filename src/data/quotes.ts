@@ -917,6 +917,14 @@ export const quotes: FaithQuote[] = [
     sourceTitle: "The Christian Post: Chris Pratt urges fans to turn to Jesus this Christmas: 'He's here right now' (Leah MarieAnn Klett, Dec 3, 2026, quoting Pratt's Instagram video)",
     sourceUrl: 'https://www.christianpost.com/news/chris-pratt-urges-fans-to-turn-to-jesus-this-christmas.html',
   },
+  {
+    id: 'dosunmu-credit-to-jesus-2026',
+    person: 'Ayo Dosunmu (Minnesota Timberwolves guard)',
+    quote: "I can't and won't take this moment for granted … I'm blessed. I give all the credit to Jesus Christ.",
+    year: 2026,
+    sourceTitle: "Sports Spectrum: Ayo Dosunmu thriving for Minnesota Timberwolves, while faith in Jesus is 'very important to me' (Kevin Mercer, Dec 1, 2026, quoting his 2026 playoff press conference)",
+    sourceUrl: 'https://sportsspectrum.com/sport/basketball/2026/12/01/ayo-dosunmu-timberwolves-faith-jesus-very-important/',
+  },
 ];
 /** Local calendar day-of-year, 0-based (Jan 1 = 0). */
 export function dayIndexForDate(date: Date = new Date()): number {
