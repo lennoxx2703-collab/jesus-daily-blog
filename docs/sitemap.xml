@@ -796,6 +796,11 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://lennoxx2703-collab.github.io/jesus-daily-blog/tags/mark/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://lennoxx2703-collab.github.io/jesus-daily-blog/tags/mary/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
@@ -2652,6 +2657,11 @@
   </url>
   <url>
     <loc>https://lennoxx2703-collab.github.io/jesus-daily-blog/posts/2026-12-08-mary-kept-all-these-things/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://lennoxx2703-collab.github.io/jesus-daily-blog/posts/2026-12-09-a-great-while-before-day/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
