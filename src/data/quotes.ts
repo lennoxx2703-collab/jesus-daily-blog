@@ -925,6 +925,14 @@ export const quotes: FaithQuote[] = [
     sourceTitle: "Sports Spectrum: Ayo Dosunmu thriving for Minnesota Timberwolves, while faith in Jesus is 'very important to me' (Kevin Mercer, Dec 1, 2026, quoting his 2026 playoff press conference)",
     sourceUrl: 'https://sportsspectrum.com/sport/basketball/2026/12/01/ayo-dosunmu-timberwolves-faith-jesus-very-important/',
   },
+  {
+    id: 'demore-barnes-lord-has-other-work-2026',
+    person: 'Demore Barnes (actor, Star Trek: Strange New Worlds)',
+    quote: "I don't need to be the one to change the climate for other people. That's not my responsibility. The Lord has other work for me.",
+    year: 2026,
+    sourceTitle: 'CBN News: Demore Barnes Lands a New Star Trek Role, but Faith Role Comes First (Jackson Harris, Dec 9, 2026)',
+    sourceUrl: 'https://cbn.com/news/entertainment/demore-barnes-lands-new-star-trek-role-faith-role-comes-first',
+  },
 ];
 /** Local calendar day-of-year, 0-based (Jan 1 = 0). */
 export function dayIndexForDate(date: Date = new Date()): number {
