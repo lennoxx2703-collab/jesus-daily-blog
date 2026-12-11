@@ -933,6 +933,14 @@ export const quotes: FaithQuote[] = [
     sourceTitle: 'CBN News: Demore Barnes Lands a New Star Trek Role, but Faith Role Comes First (Jackson Harris, Dec 9, 2026)',
     sourceUrl: 'https://cbn.com/news/entertainment/demore-barnes-lands-new-star-trek-role-faith-role-comes-first',
   },
+  {
+    id: 'bo-nix-salvation-in-jesus-2026',
+    person: 'Bo Nix (Denver Broncos QB)',
+    quote: "I believe that I have salvation in Jesus. One day, like everybody, I’m gonna [die], and I feel strong that I’m gonna go be with Jesus.",
+    year: 2026,
+    sourceTitle: "Sports Spectrum: Denver Broncos QB Bo Nix has big game after emotional week, knows 'I have salvation in Jesus' (Kevin Mercer, Dec 7, 2026, quoting his Dec 2, 2026 media remarks)",
+    sourceUrl: 'https://sportsspectrum.com/sport/football/2026/12/07/denver-broncos-bo-nix-big-game-salvation-jesus/',
+  },
 ];
 /** Local calendar day-of-year, 0-based (Jan 1 = 0). */
 export function dayIndexForDate(date: Date = new Date()): number {
