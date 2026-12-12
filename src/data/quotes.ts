@@ -941,6 +941,14 @@ export const quotes: FaithQuote[] = [
     sourceTitle: "Sports Spectrum: Denver Broncos QB Bo Nix has big game after emotional week, knows 'I have salvation in Jesus' (Kevin Mercer, Dec 7, 2026, quoting his Dec 2, 2026 media remarks)",
     sourceUrl: 'https://sportsspectrum.com/sport/football/2026/12/07/denver-broncos-bo-nix-big-game-salvation-jesus/',
   },
+  {
+    id: 'hudson-woman-of-faith-vatican-2026',
+    person: 'Jennifer Hudson',
+    quote: 'Faith is hope, you know. Iʼm a woman of faith, and that is the thing that has blessed me and led me through my every trial and every tribulation of my life.',
+    year: 2026,
+    sourceTitle: 'EWTN Vatican: Jennifer Hudson highlights faith ahead of Vatican Christmas Concert (Holy See Press Office press conference, Dec 4, 2026)',
+    sourceUrl: 'https://ewtnvatican.com/articles/jennifer-hudson-highlights-faith-ahead-of-vatican-christmas-concert',
+  },
 ];
 /** Local calendar day-of-year, 0-based (Jan 1 = 0). */
 export function dayIndexForDate(date: Date = new Date()): number {
