@@ -1,6 +1,6 @@
 ---
 title: "I Believe. What Do I Need to Do?"
-description: In Central Asia, a man scrolling his phone during Ramadan stopped at a gospel ad. A chatbot, then a real person, then a Christian across the table, then a church pew — and after two or three weeks, a simple question: "I believe. What do I need to do?"
+description: 'In Central Asia, a man scrolling his phone during Ramadan stopped at a gospel ad. A chatbot, then a real person, then a Christian across the table, then a church pew — and after two or three weeks, a simple question: "I believe. What do I need to do?"'
 pubDate: 2026-12-13
 kind: modern
 source: "International Mission Board (Tessa Sanchez), IMB's online Christmas ads lead seekers toward truth (CC BY-NC 4.0)"
