@@ -949,6 +949,14 @@ export const quotes: FaithQuote[] = [
     sourceTitle: 'EWTN Vatican: Jennifer Hudson highlights faith ahead of Vatican Christmas Concert (Holy See Press Office press conference, Dec 4, 2026)',
     sourceUrl: 'https://ewtnvatican.com/articles/jennifer-hudson-highlights-faith-ahead-of-vatican-christmas-concert',
   },
+  {
+    id: 'langley-god-loves-us-railbird-2026',
+    person: 'Ella Langley',
+    quote: 'The fact that we have a God that loves us is why you are good enough today. You will always be good enough.',
+    year: 2026,
+    sourceTitle: "Movieguide: Ella Langley Reminds Fans 'We Have a God That Loves Us' (June 12, 2026, quoting her Railbird Festival set in Lexington, KY, via Fox News)",
+    sourceUrl: 'https://www.movieguide.org/news-articles/ella-langley-reminds-fans-we-have-a-god-that-loves-us.html',
+  },
 ];
 /** Local calendar day-of-year, 0-based (Jan 1 = 0). */
 export function dayIndexForDate(date: Date = new Date()): number {
