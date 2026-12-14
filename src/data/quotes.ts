@@ -957,6 +957,16 @@ export const quotes: FaithQuote[] = [
     sourceTitle: "Movieguide: Ella Langley Reminds Fans 'We Have a God That Loves Us' (June 12, 2026, quoting her Railbird Festival set in Lexington, KY, via Fox News)",
     sourceUrl: 'https://www.movieguide.org/news-articles/ella-langley-reminds-fans-we-have-a-god-that-loves-us.html',
   },
+  {
+    id: 'brandon-lake-wrong-picture-of-jesus-2026',
+    person: 'Brandon Lake',
+    quote:
+      "This song is for anyone who's ever had the wrong picture of Jesus. He's full of grace, and He's especially fond of the misfits.",
+    year: 2026,
+    sourceTitle: 'Instagram, on "The Jesus I Know Now" (via Air1, Apr 2026)',
+    sourceUrl:
+      'https://www.air1.com/faith/closer-look/music-news/brandon-lake-lainey-wilson-release-country-worship-song-the-jesus-i-know-now-14060',
+  },
 ];
 /** Local calendar day-of-year, 0-based (Jan 1 = 0). */
 export function dayIndexForDate(date: Date = new Date()): number {
