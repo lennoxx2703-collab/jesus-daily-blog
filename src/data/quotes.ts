@@ -967,6 +967,16 @@ export const quotes: FaithQuote[] = [
     sourceUrl:
       'https://www.air1.com/faith/closer-look/music-news/brandon-lake-lainey-wilson-release-country-worship-song-the-jesus-i-know-now-14060',
   },
+  {
+    id: 'anthony-richardson-keep-trusting-him-2026',
+    person: 'Anthony Richardson (Indianapolis Colts QB)',
+    quote:
+      "I just try to keep my faith in God, keep trusting Him. That's the easiest part for me, just keep trusting in Him because I already know He has everything laid out.",
+    year: 2026,
+    sourceTitle: 'Sports Spectrum (postgame remarks, Dec 2026)',
+    sourceUrl:
+      'https://sportsspectrum.com/sport/football/2026/12/14/colts-anthony-richardson-praising-god-adversity-3-td/',
+  },
 ];
 /** Local calendar day-of-year, 0-based (Jan 1 = 0). */
 export function dayIndexForDate(date: Date = new Date()): number {
