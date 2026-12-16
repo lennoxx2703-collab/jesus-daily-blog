@@ -977,6 +977,16 @@ export const quotes: FaithQuote[] = [
     sourceUrl:
       'https://sportsspectrum.com/sport/football/2026/12/14/colts-anthony-richardson-praising-god-adversity-3-td/',
   },
+  {
+    id: 'taye-diggs-baby-jesus-heart-2026',
+    person: 'Taye Diggs',
+    quote:
+      "I love those moments because those are the moments, surprisingly so, that brought it into my heart. They reminded me how real these moments were, and that’s when you kind of can connect or reconnect.",
+    year: 2026,
+    sourceTitle: 'Fox News Digital interview on “The Chosen: The Three Kings” (Dec 2026)',
+    sourceUrl:
+      'https://www.foxnews.com/entertainment/taye-diggs-church-rules-regulations-pushed-away-reconnected-faith',
+  },
 ];
 /** Local calendar day-of-year, 0-based (Jan 1 = 0). */
 export function dayIndexForDate(date: Date = new Date()): number {
