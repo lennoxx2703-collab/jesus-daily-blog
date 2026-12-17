@@ -987,6 +987,16 @@ export const quotes: FaithQuote[] = [
     sourceUrl:
       'https://www.foxnews.com/entertainment/taye-diggs-church-rules-regulations-pushed-away-reconnected-faith',
   },
+  {
+    id: 'jennifer-hudson-greatest-gift-christ-2026',
+    person: 'Jennifer Hudson',
+    quote:
+      "The greatest gift they gave us was Christ. And so that's what I lean on each and every day.",
+    year: 2026,
+    sourceTitle: 'Holy See Press Office remarks, via OSV News (Dec 2026)',
+    sourceUrl:
+      'https://www.osvnews.com/jennifer-hudson-says-christ-is-the-greatest-gift-ahead-of-vatican-christmas-concert-with-pope-leo/',
+  },
 ];
 /** Local calendar day-of-year, 0-based (Jan 1 = 0). */
 export function dayIndexForDate(date: Date = new Date()): number {
