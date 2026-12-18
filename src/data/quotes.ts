@@ -997,6 +997,16 @@ export const quotes: FaithQuote[] = [
     sourceUrl:
       'https://www.osvnews.com/jennifer-hudson-says-christ-is-the-greatest-gift-ahead-of-vatican-christmas-concert-with-pope-leo/',
   },
+  {
+    id: 'frankie-muniz-live-for-jesus-christ-2025',
+    person: 'Frankie Muniz',
+    quote:
+      "Happy Sunday! I am proud to say I live for Jesus Christ. Who's with me?",
+    year: 2025,
+    sourceTitle: 'X post, via EWTN Great Britain / ChurchPOP (Nov 2025)',
+    sourceUrl:
+      'https://ewtn.co.uk/chpop-actor-frankie-muniz-makes-public-declaration-of-faith-i-live-for-jesus-christ/',
+  },
 ];
 /** Local calendar day-of-year, 0-based (Jan 1 = 0). */
 export function dayIndexForDate(date: Date = new Date()): number {
