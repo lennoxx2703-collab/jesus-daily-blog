@@ -1007,6 +1007,16 @@ export const quotes: FaithQuote[] = [
     sourceUrl:
       'https://ewtn.co.uk/chpop-actor-frankie-muniz-makes-public-declaration-of-faith-i-live-for-jesus-christ/',
   },
+  {
+    id: 'hannah-hidalgo-christ-is-my-everything-2024',
+    person: 'Hannah Hidalgo',
+    quote:
+      "Christ is my everything. He’s my Lord and Savior. He’s the reason that I fight, the reason that I do everything and the reason that I do what I do. He’s just everything in my life, and I wouldn’t be able to do anything without Him.",
+    year: 2024,
+    sourceTitle: 'Sports Spectrum Podcast (via Sports Spectrum, Dec 2026)',
+    sourceUrl:
+      'https://sportsspectrum.com/sport/basketball/2026/12/15/notre-dame-hannah-hidalgo-scoring-christ-everything/',
+  },
 ];
 /** Local calendar day-of-year, 0-based (Jan 1 = 0). */
 export function dayIndexForDate(date: Date = new Date()): number {
