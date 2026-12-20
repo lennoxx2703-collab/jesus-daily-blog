@@ -1017,6 +1017,16 @@ export const quotes: FaithQuote[] = [
     sourceUrl:
       'https://sportsspectrum.com/sport/basketball/2026/12/15/notre-dame-hannah-hidalgo-scoring-christ-everything/',
   },
+  {
+    id: 'maxence-lacroix-grow-with-christ-2026',
+    person: 'Maxence Lacroix',
+    quote:
+      "For a football player, of course to be injured is not a good moment, but I don’t take it like a bad moment. I take it also for an opportunity to grow with Christ, because I don’t think it’s negative or it’s bad, this will help you more.",
+    year: 2026,
+    sourceTitle: 'Chelsea FC official interview (Dec 2026)',
+    sourceUrl:
+      'https://www.chelseafc.com/en/news/article/lacroix-explains-how-his-faith-helps-him-through-tough-times',
+  },
 ];
 /** Local calendar day-of-year, 0-based (Jan 1 = 0). */
 export function dayIndexForDate(date: Date = new Date()): number {
