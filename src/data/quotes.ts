@@ -1027,6 +1027,16 @@ export const quotes: FaithQuote[] = [
     sourceUrl:
       'https://www.chelseafc.com/en/news/article/lacroix-explains-how-his-faith-helps-him-through-tough-times',
   },
+  {
+    id: 'joe-henley-moment-without-the-lord-2026',
+    person: 'Joe Henley',
+    quote:
+      "I can’t go a moment of my day without the Lord. I can’t do it. You live a life completely and totally surrendered to the Lord and faithful to Him and serving Him.",
+    year: 2026,
+    sourceTitle: "Deepest Dream interview (Nov 2026; Season 30 winner of NBC's The Voice)",
+    sourceUrl:
+      'https://deepestdream.com/the-voice-artist-joe-henley-leans-on-faith-and-family-amid-storied-music-journey/',
+  },
 ];
 /** Local calendar day-of-year, 0-based (Jan 1 = 0). */
 export function dayIndexForDate(date: Date = new Date()): number {
