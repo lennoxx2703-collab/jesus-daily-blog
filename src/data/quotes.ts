@@ -1037,6 +1037,16 @@ export const quotes: FaithQuote[] = [
     sourceUrl:
       'https://deepestdream.com/the-voice-artist-joe-henley-leans-on-faith-and-family-amid-storied-music-journey/',
   },
+  {
+    id: 'jaxon-smith-njigba-jesus-is-everything-2026',
+    person: 'Jaxon Smith-Njigba',
+    quote:
+      "Jesus, for me, is everything. This is Who I do it for. I’m here to serve Him and to serve others.",
+    year: 2026,
+    sourceTitle: 'Sports Spectrum (Super Bowl LX Opening Night press conference, Feb 2026)',
+    sourceUrl:
+      'https://sportsspectrum.com/sport/football/2026/09/21/seattle-seahawks-jaxon-smith-njigba-3-tds-god-be-glory/',
+  },
 ];
 /** Local calendar day-of-year, 0-based (Jan 1 = 0). */
 export function dayIndexForDate(date: Date = new Date()): number {
